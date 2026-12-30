@@ -1,0 +1,7 @@
+# the crash test itself needs nothing but Python 3.10 or newer
+pytest
+# only for research/
+numpy
+pandas
+numba
+duckdb
