@@ -1,0 +1,521 @@
+day,check,value,stopped,seconds,stopped_shock,seconds_shock
+2026-08-03,jump limit,50,0,80400,0,0
+2026-08-03,jump + confirmation,1,0,80400,0,0
+2026-08-03,no-update timer,30,0,80400,0,0
+2026-08-03,second feed,25,0,80400,0,0
+2026-08-03,two-stage,"(8, 3)",7,80400,0,0
+2026-08-03,lasting difference,10,0,80400,0,0
+2026-08-03,plain gap,25,0,80400,0,0
+2026-08-03,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-04,jump limit,50,0,80400,0,0
+2026-08-04,jump + confirmation,1,0,80400,0,0
+2026-08-04,no-update timer,30,0,80400,0,0
+2026-08-04,second feed,25,0,80400,0,0
+2026-08-04,two-stage,"(8, 3)",83,80400,0,0
+2026-08-04,lasting difference,10,0,80400,0,0
+2026-08-04,plain gap,25,0,80400,0,0
+2026-08-04,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-05,jump limit,50,0,80400,0,0
+2026-08-05,jump + confirmation,1,0,80400,0,0
+2026-08-05,no-update timer,30,0,80400,0,0
+2026-08-05,second feed,25,0,80400,0,0
+2026-08-05,two-stage,"(8, 3)",33,80400,0,0
+2026-08-05,lasting difference,10,0,80400,0,0
+2026-08-05,plain gap,25,0,80400,0,0
+2026-08-05,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-06,jump limit,50,0,80400,0,0
+2026-08-06,jump + confirmation,1,0,80400,0,0
+2026-08-06,no-update timer,30,0,80400,0,0
+2026-08-06,second feed,25,0,80400,0,0
+2026-08-06,two-stage,"(8, 3)",48,80400,0,0
+2026-08-06,lasting difference,10,0,80400,0,0
+2026-08-06,plain gap,25,0,80400,0,0
+2026-08-06,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-07,jump limit,50,0,73500,0,900
+2026-08-07,jump + confirmation,1,0,73500,0,900
+2026-08-07,no-update timer,30,0,73500,0,900
+2026-08-07,second feed,25,6,73500,0,900
+2026-08-07,two-stage,"(8, 3)",127,73500,56,900
+2026-08-07,lasting difference,10,72,73500,0,900
+2026-08-07,plain gap,25,6,73500,0,900
+2026-08-07,timer + second feed + plain gap,chosen,6,73500,0,900
+2026-08-10,jump limit,50,0,80400,0,0
+2026-08-10,jump + confirmation,1,0,80400,0,0
+2026-08-10,no-update timer,30,0,80400,0,0
+2026-08-10,second feed,25,0,80400,0,0
+2026-08-10,two-stage,"(8, 3)",37,80400,0,0
+2026-08-10,lasting difference,10,0,80400,0,0
+2026-08-10,plain gap,25,0,80400,0,0
+2026-08-10,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-11,jump limit,50,0,80400,0,0
+2026-08-11,jump + confirmation,1,0,80400,0,0
+2026-08-11,no-update timer,30,0,80400,0,0
+2026-08-11,second feed,25,0,80400,0,0
+2026-08-11,two-stage,"(8, 3)",13,80400,0,0
+2026-08-11,lasting difference,10,0,80400,0,0
+2026-08-11,plain gap,25,0,80400,0,0
+2026-08-11,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-12,jump limit,50,0,80400,0,0
+2026-08-12,jump + confirmation,1,0,80400,0,0
+2026-08-12,no-update timer,30,0,80400,0,0
+2026-08-12,second feed,25,6,80400,0,0
+2026-08-12,two-stage,"(8, 3)",44,80400,0,0
+2026-08-12,lasting difference,10,0,80400,0,0
+2026-08-12,plain gap,25,6,80400,0,0
+2026-08-12,timer + second feed + plain gap,chosen,6,80400,0,0
+2026-08-13,jump limit,50,0,80400,0,0
+2026-08-13,jump + confirmation,1,0,80400,0,0
+2026-08-13,no-update timer,30,0,80400,0,0
+2026-08-13,second feed,25,0,80400,0,0
+2026-08-13,two-stage,"(8, 3)",24,80400,0,0
+2026-08-13,lasting difference,10,0,80400,0,0
+2026-08-13,plain gap,25,6,80400,0,0
+2026-08-13,timer + second feed + plain gap,chosen,6,80400,0,0
+2026-08-14,jump limit,50,0,73500,0,0
+2026-08-14,jump + confirmation,1,0,73500,0,0
+2026-08-14,no-update timer,30,0,73500,0,0
+2026-08-14,second feed,25,0,73500,0,0
+2026-08-14,two-stage,"(8, 3)",8,73500,0,0
+2026-08-14,lasting difference,10,0,73500,0,0
+2026-08-14,plain gap,25,0,73500,0,0
+2026-08-14,timer + second feed + plain gap,chosen,0,73500,0,0
+2026-08-17,jump limit,50,0,80400,0,0
+2026-08-17,jump + confirmation,1,0,80400,0,0
+2026-08-17,no-update timer,30,0,80400,0,0
+2026-08-17,second feed,25,0,80400,0,0
+2026-08-17,two-stage,"(8, 3)",15,80400,0,0
+2026-08-17,lasting difference,10,0,80400,0,0
+2026-08-17,plain gap,25,0,80400,0,0
+2026-08-17,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-18,jump limit,50,0,80400,0,0
+2026-08-18,jump + confirmation,1,0,80400,0,0
+2026-08-18,no-update timer,30,0,80400,0,0
+2026-08-18,second feed,25,0,80400,0,0
+2026-08-18,two-stage,"(8, 3)",24,80400,0,0
+2026-08-18,lasting difference,10,0,80400,0,0
+2026-08-18,plain gap,25,0,80400,0,0
+2026-08-18,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-19,jump limit,50,0,80400,0,900
+2026-08-19,jump + confirmation,1,0,80400,0,900
+2026-08-19,no-update timer,30,0,80400,0,900
+2026-08-19,second feed,25,0,80400,0,900
+2026-08-19,two-stage,"(8, 3)",6,80400,0,900
+2026-08-19,lasting difference,10,0,80400,0,900
+2026-08-19,plain gap,25,0,80400,0,900
+2026-08-19,timer + second feed + plain gap,chosen,0,80400,0,900
+2026-08-20,jump limit,50,0,80400,0,0
+2026-08-20,jump + confirmation,1,0,80400,0,0
+2026-08-20,no-update timer,30,0,80400,0,0
+2026-08-20,second feed,25,0,80400,0,0
+2026-08-20,two-stage,"(8, 3)",19,80400,0,0
+2026-08-20,lasting difference,10,0,80400,0,0
+2026-08-20,plain gap,25,0,80400,0,0
+2026-08-20,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-21,jump limit,50,0,73500,0,0
+2026-08-21,jump + confirmation,1,0,73500,0,0
+2026-08-21,no-update timer,30,0,73500,0,0
+2026-08-21,second feed,25,0,73500,0,0
+2026-08-21,two-stage,"(8, 3)",0,73500,0,0
+2026-08-21,lasting difference,10,0,73500,0,0
+2026-08-21,plain gap,25,0,73500,0,0
+2026-08-21,timer + second feed + plain gap,chosen,0,73500,0,0
+2026-08-24,jump limit,50,0,80400,0,0
+2026-08-24,jump + confirmation,1,0,80400,0,0
+2026-08-24,no-update timer,30,0,80400,0,0
+2026-08-24,second feed,25,0,80400,0,0
+2026-08-24,two-stage,"(8, 3)",6,80400,0,0
+2026-08-24,lasting difference,10,0,80400,0,0
+2026-08-24,plain gap,25,0,80400,0,0
+2026-08-24,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-25,jump limit,50,0,80400,0,0
+2026-08-25,jump + confirmation,1,0,80400,0,0
+2026-08-25,no-update timer,30,0,80400,0,0
+2026-08-25,second feed,25,0,80400,0,0
+2026-08-25,two-stage,"(8, 3)",18,80400,0,0
+2026-08-25,lasting difference,10,0,80400,0,0
+2026-08-25,plain gap,25,0,80400,0,0
+2026-08-25,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-08-26,jump limit,50,0,80400,0,0
+2026-08-26,jump + confirmation,1,0,80400,0,0
+2026-08-26,no-update timer,30,0,80400,0,0
+2026-08-26,second feed,25,0,80400,0,0
+2026-08-26,two-stage,"(8, 3)",25,80400,0,0
+2026-08-26,lasting difference,10,0,80400,0,0
+2026-08-26,plain gap,25,6,80400,0,0
+2026-08-26,timer + second feed + plain gap,chosen,6,80400,0,0
+2026-08-27,jump limit,50,0,80400,0,0
+2026-08-27,jump + confirmation,1,0,80400,0,0
+2026-08-27,no-update timer,30,0,80400,0,0
+2026-08-27,second feed,25,0,80400,0,0
+2026-08-27,two-stage,"(8, 3)",12,80400,0,0
+2026-08-27,lasting difference,10,0,80400,0,0
+2026-08-27,plain gap,25,6,80400,0,0
+2026-08-27,timer + second feed + plain gap,chosen,6,80400,0,0
+2026-08-28,jump limit,50,0,73500,0,900
+2026-08-28,jump + confirmation,1,0,73500,0,900
+2026-08-28,no-update timer,30,0,73500,0,900
+2026-08-28,second feed,25,0,73500,0,900
+2026-08-28,two-stage,"(8, 3)",21,73500,18,900
+2026-08-28,lasting difference,10,0,73500,0,900
+2026-08-28,plain gap,25,0,73500,0,900
+2026-08-28,timer + second feed + plain gap,chosen,0,73500,0,900
+2026-08-31,jump limit,50,0,80400,0,900
+2026-08-31,jump + confirmation,1,0,80400,0,900
+2026-08-31,no-update timer,30,0,80400,0,900
+2026-08-31,second feed,25,0,80400,0,900
+2026-08-31,two-stage,"(8, 3)",6,80400,0,900
+2026-08-31,lasting difference,10,0,80400,0,900
+2026-08-31,plain gap,25,0,80400,0,900
+2026-08-31,timer + second feed + plain gap,chosen,0,80400,0,900
+2026-09-01,jump limit,50,0,80400,0,0
+2026-09-01,jump + confirmation,1,0,80400,0,0
+2026-09-01,no-update timer,30,0,80400,0,0
+2026-09-01,second feed,25,0,80400,0,0
+2026-09-01,two-stage,"(8, 3)",6,80400,0,0
+2026-09-01,lasting difference,10,0,80400,0,0
+2026-09-01,plain gap,25,0,80400,0,0
+2026-09-01,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-02,jump limit,50,0,80400,0,0
+2026-09-02,jump + confirmation,1,0,80400,0,0
+2026-09-02,no-update timer,30,0,80400,0,0
+2026-09-02,second feed,25,0,80400,0,0
+2026-09-02,two-stage,"(8, 3)",30,80400,0,0
+2026-09-02,lasting difference,10,0,80400,0,0
+2026-09-02,plain gap,25,0,80400,0,0
+2026-09-02,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-03,jump limit,50,0,80400,0,0
+2026-09-03,jump + confirmation,1,0,80400,0,0
+2026-09-03,no-update timer,30,0,80400,0,0
+2026-09-03,second feed,25,0,80400,0,0
+2026-09-03,two-stage,"(8, 3)",27,80400,0,0
+2026-09-03,lasting difference,10,0,80400,0,0
+2026-09-03,plain gap,25,0,80400,0,0
+2026-09-03,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-04,jump limit,50,305,73500,305,900
+2026-09-04,jump + confirmation,1,6,73500,6,900
+2026-09-04,no-update timer,30,0,73500,0,900
+2026-09-04,second feed,25,19,73500,19,900
+2026-09-04,two-stage,"(8, 3)",62,73500,62,900
+2026-09-04,lasting difference,10,0,73500,0,900
+2026-09-04,plain gap,25,11,73500,11,900
+2026-09-04,timer + second feed + plain gap,chosen,19,73500,19,900
+2026-09-07,jump limit,50,0,80400,0,0
+2026-09-07,jump + confirmation,1,0,80400,0,0
+2026-09-07,no-update timer,30,0,80400,0,0
+2026-09-07,second feed,25,0,80400,0,0
+2026-09-07,two-stage,"(8, 3)",0,80400,0,0
+2026-09-07,lasting difference,10,32,80400,0,0
+2026-09-07,plain gap,25,0,80400,0,0
+2026-09-07,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-08,jump limit,50,0,80400,0,900
+2026-09-08,jump + confirmation,1,0,80400,0,900
+2026-09-08,no-update timer,30,0,80400,0,900
+2026-09-08,second feed,25,0,80400,0,900
+2026-09-08,two-stage,"(8, 3)",60,80400,39,900
+2026-09-08,lasting difference,10,0,80400,0,900
+2026-09-08,plain gap,25,0,80400,0,900
+2026-09-08,timer + second feed + plain gap,chosen,0,80400,0,900
+2026-09-09,jump limit,50,0,80400,0,900
+2026-09-09,jump + confirmation,1,0,80400,0,900
+2026-09-09,no-update timer,30,0,80400,0,900
+2026-09-09,second feed,25,0,80400,0,900
+2026-09-09,two-stage,"(8, 3)",59,80400,49,900
+2026-09-09,lasting difference,10,0,80400,0,900
+2026-09-09,plain gap,25,0,80400,0,900
+2026-09-09,timer + second feed + plain gap,chosen,0,80400,0,900
+2026-09-10,jump limit,50,0,80400,0,900
+2026-09-10,jump + confirmation,1,0,80400,0,900
+2026-09-10,no-update timer,30,0,80400,0,900
+2026-09-10,second feed,25,0,80400,0,900
+2026-09-10,two-stage,"(8, 3)",22,80400,9,900
+2026-09-10,lasting difference,10,0,80400,0,900
+2026-09-10,plain gap,25,0,80400,0,900
+2026-09-10,timer + second feed + plain gap,chosen,0,80400,0,900
+2026-09-11,jump limit,50,0,73500,0,0
+2026-09-11,jump + confirmation,1,0,73500,0,0
+2026-09-11,no-update timer,30,0,73500,0,0
+2026-09-11,second feed,25,7,73500,0,0
+2026-09-11,two-stage,"(8, 3)",53,73500,0,0
+2026-09-11,lasting difference,10,0,73500,0,0
+2026-09-11,plain gap,25,18,73500,0,0
+2026-09-11,timer + second feed + plain gap,chosen,19,73500,0,0
+2026-09-14,jump limit,50,0,80400,0,0
+2026-09-14,jump + confirmation,1,0,80400,0,0
+2026-09-14,no-update timer,30,0,80400,0,0
+2026-09-14,second feed,25,0,80400,0,0
+2026-09-14,two-stage,"(8, 3)",22,80400,0,0
+2026-09-14,lasting difference,10,0,80400,0,0
+2026-09-14,plain gap,25,0,80400,0,0
+2026-09-14,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-15,jump limit,50,0,80400,0,0
+2026-09-15,jump + confirmation,1,0,80400,0,0
+2026-09-15,no-update timer,30,0,80400,0,0
+2026-09-15,second feed,25,0,80400,0,0
+2026-09-15,two-stage,"(8, 3)",7,80400,0,0
+2026-09-15,lasting difference,10,0,80400,0,0
+2026-09-15,plain gap,25,0,80400,0,0
+2026-09-15,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-16,jump limit,50,0,80400,0,900
+2026-09-16,jump + confirmation,1,0,80400,0,900
+2026-09-16,no-update timer,30,0,80400,0,900
+2026-09-16,second feed,25,0,80400,0,900
+2026-09-16,two-stage,"(8, 3)",59,80400,40,900
+2026-09-16,lasting difference,10,0,80400,0,900
+2026-09-16,plain gap,25,17,80400,0,900
+2026-09-16,timer + second feed + plain gap,chosen,17,80400,0,900
+2026-09-17,jump limit,50,0,80400,0,0
+2026-09-17,jump + confirmation,1,0,80400,0,0
+2026-09-17,no-update timer,30,0,80400,0,0
+2026-09-17,second feed,25,0,80400,0,0
+2026-09-17,two-stage,"(8, 3)",8,80400,0,0
+2026-09-17,lasting difference,10,0,80400,0,0
+2026-09-17,plain gap,25,0,80400,0,0
+2026-09-17,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-18,jump limit,50,0,73500,0,0
+2026-09-18,jump + confirmation,1,0,73500,0,0
+2026-09-18,no-update timer,30,0,73500,0,0
+2026-09-18,second feed,25,0,73500,0,0
+2026-09-18,two-stage,"(8, 3)",0,73500,0,0
+2026-09-18,lasting difference,10,0,73500,0,0
+2026-09-18,plain gap,25,0,73500,0,0
+2026-09-18,timer + second feed + plain gap,chosen,0,73500,0,0
+2026-09-21,jump limit,50,0,80400,0,0
+2026-09-21,jump + confirmation,1,0,80400,0,0
+2026-09-21,no-update timer,30,0,80400,0,0
+2026-09-21,second feed,25,0,80400,0,0
+2026-09-21,two-stage,"(8, 3)",7,80400,0,0
+2026-09-21,lasting difference,10,0,80400,0,0
+2026-09-21,plain gap,25,0,80400,0,0
+2026-09-21,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-22,jump limit,50,0,80400,0,0
+2026-09-22,jump + confirmation,1,0,80400,0,0
+2026-09-22,no-update timer,30,0,80400,0,0
+2026-09-22,second feed,25,0,80400,0,0
+2026-09-22,two-stage,"(8, 3)",14,80400,0,0
+2026-09-22,lasting difference,10,0,80400,0,0
+2026-09-22,plain gap,25,0,80400,0,0
+2026-09-22,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-23,jump limit,50,0,80400,0,0
+2026-09-23,jump + confirmation,1,0,80400,0,0
+2026-09-23,no-update timer,30,0,80400,0,0
+2026-09-23,second feed,25,0,80400,0,0
+2026-09-23,two-stage,"(8, 3)",6,80400,0,0
+2026-09-23,lasting difference,10,0,80400,0,0
+2026-09-23,plain gap,25,0,80400,0,0
+2026-09-23,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-24,jump limit,50,0,80400,0,0
+2026-09-24,jump + confirmation,1,0,80400,0,0
+2026-09-24,no-update timer,30,0,80400,0,0
+2026-09-24,second feed,25,0,80400,0,0
+2026-09-24,two-stage,"(8, 3)",68,80400,0,0
+2026-09-24,lasting difference,10,0,80400,0,0
+2026-09-24,plain gap,25,0,80400,0,0
+2026-09-24,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-25,jump limit,50,0,73500,0,0
+2026-09-25,jump + confirmation,1,0,73500,0,0
+2026-09-25,no-update timer,30,0,73500,0,0
+2026-09-25,second feed,25,0,73500,0,0
+2026-09-25,two-stage,"(8, 3)",11,73500,0,0
+2026-09-25,lasting difference,10,0,73500,0,0
+2026-09-25,plain gap,25,0,73500,0,0
+2026-09-25,timer + second feed + plain gap,chosen,0,73500,0,0
+2026-09-28,jump limit,50,0,80400,0,0
+2026-09-28,jump + confirmation,1,0,80400,0,0
+2026-09-28,no-update timer,30,0,80400,0,0
+2026-09-28,second feed,25,0,80400,0,0
+2026-09-28,two-stage,"(8, 3)",121,80400,0,0
+2026-09-28,lasting difference,10,0,80400,0,0
+2026-09-28,plain gap,25,0,80400,0,0
+2026-09-28,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-29,jump limit,50,0,80400,0,0
+2026-09-29,jump + confirmation,1,0,80400,0,0
+2026-09-29,no-update timer,30,0,80400,0,0
+2026-09-29,second feed,25,0,80400,0,0
+2026-09-29,two-stage,"(8, 3)",40,80400,0,0
+2026-09-29,lasting difference,10,0,80400,0,0
+2026-09-29,plain gap,25,0,80400,0,0
+2026-09-29,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-09-30,jump limit,50,0,80400,0,0
+2026-09-30,jump + confirmation,1,0,80400,0,0
+2026-09-30,no-update timer,30,0,80400,0,0
+2026-09-30,second feed,25,0,80400,0,0
+2026-09-30,two-stage,"(8, 3)",7,80400,0,0
+2026-09-30,lasting difference,10,0,80400,0,0
+2026-09-30,plain gap,25,0,80400,0,0
+2026-09-30,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-10-01,jump limit,50,0,80400,0,0
+2026-10-01,jump + confirmation,1,0,80400,0,0
+2026-10-01,no-update timer,30,0,80400,0,0
+2026-10-01,second feed,25,0,80400,0,0
+2026-10-01,two-stage,"(8, 3)",7,80400,0,0
+2026-10-01,lasting difference,10,0,80400,0,0
+2026-10-01,plain gap,25,0,80400,0,0
+2026-10-01,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-10-02,jump limit,50,0,73500,0,900
+2026-10-02,jump + confirmation,1,0,73500,0,900
+2026-10-02,no-update timer,30,0,73500,0,900
+2026-10-02,second feed,25,0,73500,0,900
+2026-10-02,two-stage,"(8, 3)",36,73500,36,900
+2026-10-02,lasting difference,10,0,73500,0,900
+2026-10-02,plain gap,25,6,73500,6,900
+2026-10-02,timer + second feed + plain gap,chosen,6,73500,6,900
+2026-10-05,jump limit,50,0,80400,0,0
+2026-10-05,jump + confirmation,1,0,80400,0,0
+2026-10-05,no-update timer,30,0,80400,0,0
+2026-10-05,second feed,25,0,80400,0,0
+2026-10-05,two-stage,"(8, 3)",0,80400,0,0
+2026-10-05,lasting difference,10,0,80400,0,0
+2026-10-05,plain gap,25,0,80400,0,0
+2026-10-05,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-10-06,jump limit,50,0,80400,0,0
+2026-10-06,jump + confirmation,1,0,80400,0,0
+2026-10-06,no-update timer,30,0,80400,0,0
+2026-10-06,second feed,25,0,80400,0,0
+2026-10-06,two-stage,"(8, 3)",19,80400,0,0
+2026-10-06,lasting difference,10,0,80400,0,0
+2026-10-06,plain gap,25,0,80400,0,0
+2026-10-06,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-10-07,jump limit,50,0,80400,0,900
+2026-10-07,jump + confirmation,1,0,80400,0,900
+2026-10-07,no-update timer,30,0,80400,0,900
+2026-10-07,second feed,25,6,80400,0,900
+2026-10-07,two-stage,"(8, 3)",19,80400,0,900
+2026-10-07,lasting difference,10,0,80400,0,900
+2026-10-07,plain gap,25,6,80400,0,900
+2026-10-07,timer + second feed + plain gap,chosen,6,80400,0,900
+2026-10-08,jump limit,50,0,80400,0,0
+2026-10-08,jump + confirmation,1,0,80400,0,0
+2026-10-08,no-update timer,30,0,80400,0,0
+2026-10-08,second feed,25,0,80400,0,0
+2026-10-08,two-stage,"(8, 3)",30,80400,0,0
+2026-10-08,lasting difference,10,0,80400,0,0
+2026-10-08,plain gap,25,25,80400,0,0
+2026-10-08,timer + second feed + plain gap,chosen,25,80400,0,0
+2026-10-09,jump limit,50,0,73500,0,0
+2026-10-09,jump + confirmation,1,0,73500,0,0
+2026-10-09,no-update timer,30,0,73500,0,0
+2026-10-09,second feed,25,0,73500,0,0
+2026-10-09,two-stage,"(8, 3)",19,73500,0,0
+2026-10-09,lasting difference,10,0,73500,0,0
+2026-10-09,plain gap,25,0,73500,0,0
+2026-10-09,timer + second feed + plain gap,chosen,0,73500,0,0
+2026-10-12,jump limit,50,0,80400,0,0
+2026-10-12,jump + confirmation,1,0,80400,0,0
+2026-10-12,no-update timer,30,0,80400,0,0
+2026-10-12,second feed,25,0,80400,0,0
+2026-10-12,two-stage,"(8, 3)",0,80400,0,0
+2026-10-12,lasting difference,10,0,80400,0,0
+2026-10-12,plain gap,25,0,80400,0,0
+2026-10-12,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-10-13,jump limit,50,0,80400,0,0
+2026-10-13,jump + confirmation,1,0,80400,0,0
+2026-10-13,no-update timer,30,0,80400,0,0
+2026-10-13,second feed,25,0,80400,0,0
+2026-10-13,two-stage,"(8, 3)",24,80400,0,0
+2026-10-13,lasting difference,10,0,80400,0,0
+2026-10-13,plain gap,25,0,80400,0,0
+2026-10-13,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-10-14,jump limit,50,0,80400,0,900
+2026-10-14,jump + confirmation,1,0,80400,0,900
+2026-10-14,no-update timer,30,0,80400,0,900
+2026-10-14,second feed,25,8,80400,8,900
+2026-10-14,two-stage,"(8, 3)",30,80400,30,900
+2026-10-14,lasting difference,10,0,80400,0,900
+2026-10-14,plain gap,25,12,80400,6,900
+2026-10-14,timer + second feed + plain gap,chosen,20,80400,14,900
+2026-10-15,jump limit,50,0,80400,0,0
+2026-10-15,jump + confirmation,1,0,80400,0,0
+2026-10-15,no-update timer,30,0,80400,0,0
+2026-10-15,second feed,25,7,80400,0,0
+2026-10-15,two-stage,"(8, 3)",12,80400,0,0
+2026-10-15,lasting difference,10,0,80400,0,0
+2026-10-15,plain gap,25,0,80400,0,0
+2026-10-15,timer + second feed + plain gap,chosen,7,80400,0,0
+2026-10-16,jump limit,50,0,73500,0,0
+2026-10-16,jump + confirmation,1,0,73500,0,0
+2026-10-16,no-update timer,30,0,73500,0,0
+2026-10-16,second feed,25,0,73500,0,0
+2026-10-16,two-stage,"(8, 3)",0,73500,0,0
+2026-10-16,lasting difference,10,0,73500,0,0
+2026-10-16,plain gap,25,0,73500,0,0
+2026-10-16,timer + second feed + plain gap,chosen,0,73500,0,0
+2026-10-19,jump limit,50,0,80400,0,0
+2026-10-19,jump + confirmation,1,0,80400,0,0
+2026-10-19,no-update timer,30,0,80400,0,0
+2026-10-19,second feed,25,0,80400,0,0
+2026-10-19,two-stage,"(8, 3)",0,80400,0,0
+2026-10-19,lasting difference,10,0,80400,0,0
+2026-10-19,plain gap,25,20,80400,0,0
+2026-10-19,timer + second feed + plain gap,chosen,20,80400,0,0
+2026-10-20,jump limit,50,0,80400,0,0
+2026-10-20,jump + confirmation,1,0,80400,0,0
+2026-10-20,no-update timer,30,0,80400,0,0
+2026-10-20,second feed,25,0,80400,0,0
+2026-10-20,two-stage,"(8, 3)",23,80400,0,0
+2026-10-20,lasting difference,10,0,80400,0,0
+2026-10-20,plain gap,25,876,80400,0,0
+2026-10-20,timer + second feed + plain gap,chosen,876,80400,0,0
+2026-10-21,jump limit,50,0,80400,0,0
+2026-10-21,jump + confirmation,1,0,80400,0,0
+2026-10-21,no-update timer,30,0,80400,0,0
+2026-10-21,second feed,25,0,80400,0,0
+2026-10-21,two-stage,"(8, 3)",36,80400,0,0
+2026-10-21,lasting difference,10,0,80400,0,0
+2026-10-21,plain gap,25,15,80400,0,0
+2026-10-21,timer + second feed + plain gap,chosen,15,80400,0,0
+2026-10-22,jump limit,50,0,80400,0,0
+2026-10-22,jump + confirmation,1,0,80400,0,0
+2026-10-22,no-update timer,30,0,80400,0,0
+2026-10-22,second feed,25,0,80400,0,0
+2026-10-22,two-stage,"(8, 3)",0,80400,0,0
+2026-10-22,lasting difference,10,0,80400,0,0
+2026-10-22,plain gap,25,111,80400,0,0
+2026-10-22,timer + second feed + plain gap,chosen,111,80400,0,0
+2026-10-23,jump limit,50,0,73500,0,0
+2026-10-23,jump + confirmation,1,0,73500,0,0
+2026-10-23,no-update timer,30,0,73500,0,0
+2026-10-23,second feed,25,0,73500,0,0
+2026-10-23,two-stage,"(8, 3)",0,73500,0,0
+2026-10-23,lasting difference,10,0,73500,0,0
+2026-10-23,plain gap,25,0,73500,0,0
+2026-10-23,timer + second feed + plain gap,chosen,0,73500,0,0
+2026-10-26,jump limit,50,0,80400,0,0
+2026-10-26,jump + confirmation,1,0,80400,0,0
+2026-10-26,no-update timer,30,0,80400,0,0
+2026-10-26,second feed,25,0,80400,0,0
+2026-10-26,two-stage,"(8, 3)",0,80400,0,0
+2026-10-26,lasting difference,10,0,80400,0,0
+2026-10-26,plain gap,25,0,80400,0,0
+2026-10-26,timer + second feed + plain gap,chosen,0,80400,0,0
+2026-10-27,jump limit,50,0,80400,0,0
+2026-10-27,jump + confirmation,1,0,80400,0,0
+2026-10-27,no-update timer,30,10,80400,0,0
+2026-10-27,second feed,25,0,80400,0,0
+2026-10-27,two-stage,"(8, 3)",305,80400,0,0
+2026-10-27,lasting difference,10,305,80400,0,0
+2026-10-27,plain gap,25,21,80400,0,0
+2026-10-27,timer + second feed + plain gap,chosen,31,80400,0,0
+2026-10-28,jump limit,50,0,80400,0,0
+2026-10-28,jump + confirmation,1,0,80400,0,0
+2026-10-28,no-update timer,30,0,80400,0,0
+2026-10-28,second feed,25,0,80400,0,0
+2026-10-28,two-stage,"(8, 3)",101,80400,0,0
+2026-10-28,lasting difference,10,0,80400,0,0
+2026-10-28,plain gap,25,60,80400,0,0
+2026-10-28,timer + second feed + plain gap,chosen,60,80400,0,0
+2026-10-29,jump limit,50,0,80400,0,0
+2026-10-29,jump + confirmation,1,0,80400,0,0
+2026-10-29,no-update timer,30,0,80400,0,0
+2026-10-29,second feed,25,6,80400,0,0
+2026-10-29,two-stage,"(8, 3)",0,80400,0,0
+2026-10-29,lasting difference,10,0,80400,0,0
+2026-10-29,plain gap,25,21,80400,0,0
+2026-10-29,timer + second feed + plain gap,chosen,21,80400,0,0
+2026-10-30,jump limit,50,0,73500,0,0
+2026-10-30,jump + confirmation,1,0,73500,0,0
+2026-10-30,no-update timer,30,0,73500,0,0
+2026-10-30,second feed,25,0,73500,0,0
+2026-10-30,two-stage,"(8, 3)",0,73500,0,0
+2026-10-30,lasting difference,10,0,73500,0,0
+2026-10-30,plain gap,25,2927,73500,0,0
+2026-10-30,timer + second feed + plain gap,chosen,2927,73500,0,0
